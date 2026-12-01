@@ -7,7 +7,7 @@ import { getYahooAccessToken } from "@/lib/yahoo-auth";
 
 const YAHOO_API_BASE = "https://fantasysports.yahooapis.com/fantasy/v2";
 
-// This route is called by Vercel cron (weekly during NFL season)
+// Vercel cron: 09:00 UTC = 4:00 AM Eastern (5:00 AM during EDT)
 export async function GET() {
   // Verify cron secret in production
   // const authHeader = request.headers.get("authorization");
